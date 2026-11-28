@@ -21,7 +21,7 @@ from nexus_trade.utils.system import WindowsInhibitor
 if TYPE_CHECKING:
     from types import FrameType
 
-CONFIG_DIR: Final[Path] = Path("~/.config/mt5-trading").expanduser()
+CONFIG_DIR: Final[Path] = Path("~/env").expanduser()
 PROJECT_ROOT: Final[Path] = Path(__file__).resolve().parent.parent.parent
 logger = logging.getLogger(__name__)
 
