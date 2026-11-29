@@ -37,3 +37,6 @@ uv.lock
 pyrightconfig.json
 *.bat
 .vscode/
+
+*.ps1
+*.pid
